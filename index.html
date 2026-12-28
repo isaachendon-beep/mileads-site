@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MiLeads — Websites for UK driveway, paving and groundworks firms</title>
+  <meta name="description" content="Fast, mobile-first websites and Google Business Profile tune-ups for UK driveway, paving, surfacing and groundworks contractors. Based in Oxfordshire. Get a free preview built for your firm.">
+  <link rel="canonical" href="https://mileads.co.uk/">
+  <meta property="og:title" content="MiLeads">
+  <meta property="og:image" content="https://mileads.co.uk/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <style>
+@font-face { font-family: Outfit; src: url("/assets/fonts/outfit-400.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Outfit; src: url("/assets/fonts/outfit-500.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: Outfit; src: url("/assets/fonts/outfit-600.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: Outfit; src: url("/assets/fonts/outfit-700.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+
+:root {
+  --navy: #0f172a;
+  --navy-2: #182230;
+  --amber: #e07a22;
+  --amber-2: #c96512;
+  --white: #ffffff;
+  --slate: #f8fafc;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #e2e8f0;
+  --ok: #15803d;
+  --danger: #b91c1c;
+  --sans: Outfit, "Segoe UI", sans-serif;
+  --shadow: 0 18px 50px rgba(15, 23, 42, 0.18);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body {
+  margin: 0;
+  background: var(--slate);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.55;
+  padding-bottom: 104px;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+button, input, textarea { font: inherit; }
+.skip { position: absolute; left: 12px; top: -48px; background: var(--amber); color: var(--navy); padding: 8px 12px; z-index: 30; }
+.skip:focus { top: 12px; }
+.wrap { width: min(1160px, calc(100% - 32px)); margin: 0 auto; }
+
+.site-header {
+  position: sticky; top: 0; z-index: 20;
+  background: rgba(15, 23, 42, 0.94);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(14px);
+}
+.nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--white); }
+.brand svg { width: 40px; height: 40px; flex: none; }
+.brand-text { display: grid; line-height: 1; }
+.brand-text b { font-size: 20px; font-weight: 700; letter-spacing: -0.03em; }
+.brand-text .amber { color: var(--amber); }
+.brand-text small { margin-top: 4px; font-size: 10px; letter-spacing: 0.14em; color: #cbd5e1; font-weight: 600; }
+.nav-links { display: none; gap: 22px; }
+.nav-links a { color: #dbe4f0; text-decoration: none; font-size: 14px; font-weight: 500; }
+.nav-links a:hover { color: var(--white); }
+.nav-actions { display: flex; align-items: center; gap: 8px; }
+.menu-btn {
+  width: 44px; height: 44px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.16);
+  background: transparent; display: grid; place-items: center;
+}
+.menu-btn span, .menu-btn span::before, .menu-btn span::after {
+  display: block; width: 16px; height: 2px; background: white; position: relative;
+}
+.menu-btn span::before, .menu-btn span::after { content: ""; position: absolute; left: 0; }
+.menu-btn span::before { top: -5px; }
+.menu-btn span::after { top: 5px; }
+.mobile-nav { display: none; padding: 8px 0 16px; }
+.mobile-nav.open { display: grid; }
+.mobile-nav a { color: #e2e8f0; text-decoration: none; padding: 12px 0; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 48px; padding: 0 18px; border-radius: 12px; border: 1px solid transparent;
+  text-decoration: none; font-weight: 600; font-size: 15px; cursor: pointer;
+  white-space: nowrap;
+}
+.btn:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--amber); outline-offset: 3px;
+}
+.btn-amber { background: var(--amber); color: #1a1208; }
+.btn-amber:hover { background: #f08a32; }
+.btn-ghost { background: transparent; color: var(--white); border-color: rgba(255,255,255,0.28); }
+.btn-ghost:hover { background: rgba(255,255,255,0.08); }
+.btn-navy { background: var(--navy); color: var(--white); }
+.btn-line { background: var(--white); color: var(--navy); border-color: var(--line); }
+.btn-sm { min-height: 40px; padding: 0 14px; font-size: 14px; }
+.btn-block { width: 100%; }
+
+.hero {
+  position: relative;
+  color: var(--white);
+  background: var(--navy);
+  overflow: hidden;
+}
+.hero-photo {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%; object-fit: cover;
+  opacity: 0.38;
+}
+.hero::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(15,23,42,0.94) 0%, rgba(15,23,42,0.78) 48%, rgba(15,23,42,0.55) 100%);
+}
+.hero-grid {
+  position: relative; z-index: 1;
+  display: grid; gap: 28px;
+  padding: 36px 0 56px;
+}
+.kicker {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin: 0 0 14px; color: #fdba74; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
+}
+h1, h2, h3 { letter-spacing: -0.035em; line-height: 1.08; margin: 0; }
+h1 { font-size: clamp(36px, 8vw, 64px); font-weight: 700; max-width: 11em; }
+.hero .sub { margin: 16px 0 22px; color: #dbe4f0; font-size: 18px; max-width: 36rem; }
+.hero-actions { display: flex; gap: 10px; }
+.hero-actions .btn { flex: 1; }
+.fineprint { margin: 14px 0 0; color: #cbd5e1; font-size: 14px; }
+
+.devices { position: relative; min-height: 360px; padding: 0 28px 36px 0; }
+.laptop {
+  width: min(100%, 520px); margin-left: auto;
+  background: #0b1220; border: 10px solid #1e293b; border-radius: 18px 18px 8px 8px;
+  box-shadow: var(--shadow); overflow: hidden;
+}
+.laptop-bar, .phone-bar { display: flex; gap: 6px; padding: 8px 10px; background: #111827; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: #475569; }
+.site-shot { background: white; color: var(--navy); }
+.site-shot img { width: 100%; height: 150px; object-fit: cover; }
+.site-shot .pad { padding: 12px 132px 12px 12px; }
+.site-shot strong { display: block; font-size: 16px; }
+.site-shot p { margin: 4px 0 10px; color: var(--muted); font-size: 13px; }
+.rating {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #fff7ed; color: #9a3412; border-radius: 999px; padding: 4px 8px; font-size: 12px; font-weight: 700;
+}
+.shot-actions { display: flex; gap: 8px; margin-top: 10px; }
+.shot-actions span { flex: 1; text-align: center; border-radius: 8px; padding: 8px; font-size: 12px; font-weight: 700; }
+.shot-call { background: var(--navy); color: white; }
+.shot-quote { background: var(--amber); color: #1a1208; }
+.phone {
+  position: absolute; right: 0; bottom: 28px; width: 138px;
+  background: #020617; border: 8px solid #111827; border-radius: 24px;
+  box-shadow: var(--shadow); overflow: hidden;
+}
+.phone img { width: 100%; height: 92px; object-fit: cover; }
+.phone .pad { padding: 8px; background: white; color: var(--navy); }
+.phone strong { font-size: 12px; }
+.example-note { margin: 10px 0 0; color: #cbd5e1; font-size: 12px; }
+
+section.block { padding: 64px 0; }
+.section-kicker { margin: 0 0 8px; color: var(--amber-2); font-weight: 700; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; }
+h2 { font-size: clamp(28px, 5vw, 42px); font-weight: 700; max-width: 16em; }
+.lede { margin: 12px 0 0; color: var(--muted); max-width: 40rem; font-size: 17px; }
+
+.compare-wrap { margin-top: 28px; }
+.compare {
+  position: relative; overflow: hidden; border-radius: 20px; background: #0b1220;
+  box-shadow: var(--shadow); height: 460px; user-select: none; touch-action: none;
+}
+.compare-layer { position: absolute; inset: 0; }
+.compare-before { width: 50%; overflow: hidden; border-right: 3px solid var(--amber); }
+.compare-before .mock { height: 100%; }
+.compare-handle {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: 46px; height: 46px; border-radius: 50%; background: var(--amber); color: var(--navy);
+  display: grid; place-items: center; font-weight: 800; z-index: 3; pointer-events: none;
+}
+.compare input[type="range"] {
+  position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: ew-resize; z-index: 4; margin: 0;
+}
+.mock { height: 100%; }
+.mock-old {
+  background: #d6d3c9; color: #222; font-family: "Times New Roman", Times, serif; padding: 10px;
+}
+.old-shell { background: #efeee8; border: 2px solid #8a8478; height: 100%; overflow: hidden; }
+.old-head { background: #1f4e79; color: white; padding: 8px; font-size: 18px; }
+.old-nav { background: #c5c1b4; padding: 4px 8px; font-size: 12px; }
+.old-body { display: grid; grid-template-columns: 90px 1fr; gap: 8px; padding: 8px; }
+.old-side { background: #ddd9cc; padding: 6px; font-size: 11px; }
+.old-main { font-size: 13px; }
+.old-main img { width: 100%; height: 110px; object-fit: cover; filter: grayscale(0.35) contrast(0.9); }
+.old-phone { font-size: 11px; color: #333; }
+.mock-new { position: relative; background: white; color: var(--navy); }
+.mock-new img.hero-img { width: 100%; height: 250px; object-fit: cover; }
+.mock-new .pad { padding: 16px 16px 16px 52%; }
+.trustbar { display: flex; justify-content: space-between; gap: 8px; background: #0f172a; color: white; padding: 8px 12px; font-size: 12px; font-weight: 600; }
+.svc { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+.svc div { background: var(--slate); border-radius: 10px; padding: 10px; font-size: 13px; font-weight: 600; }
+.compare-labels { display: flex; justify-content: space-between; margin-top: 10px; color: var(--muted); font-size: 13px; font-weight: 600; }
+
+.gallery, .steps, .include, .prices { display: grid; gap: 16px; margin-top: 28px; }
+.card, .step-card, .include-card, .price {
+  background: var(--white); border: 1px solid var(--line); border-radius: 18px; overflow: hidden;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+}
+.browser-bar { display: flex; align-items: center; gap: 6px; padding: 10px 12px; background: #eef2f7; }
+.browser-bar span.url { margin-left: 6px; color: var(--muted); font-size: 12px; }
+.card img { width: 100%; height: 190px; object-fit: cover; }
+.card .pad, .step-card, .include-card, .price { padding: 18px; }
+.card h3, .step-card h3, .include-card h3, .price h3 { font-size: 20px; margin-bottom: 6px; }
+.card p, .step-card p, .include-card p, .price p { margin: 0; color: var(--muted); }
+.icon {
+  width: 44px; height: 44px; border-radius: 12px; background: #fff7ed; color: var(--amber-2);
+  display: grid; place-items: center; margin-bottom: 12px;
+}
+.icon svg { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 1.8; }
+.step-num { color: var(--amber-2); font-weight: 700; font-size: 13px; }
+
+.price.featured { border-color: var(--amber); box-shadow: 0 0 0 2px rgba(224, 122, 34, 0.25); }
+.price .tag { color: var(--amber-2); font-weight: 700; font-size: 13px; margin: 0 0 6px; }
+.amount { font-size: 40px; font-weight: 700; letter-spacing: -0.04em; margin: 8px 0; }
+.price .btn { margin-top: 16px; }
+
+.about {
+  display: grid; gap: 20px;
+  background: var(--navy); color: white; border-radius: 24px; overflow: hidden;
+}
+.about img { width: 100%; height: 240px; object-fit: cover; }
+.about .pad { padding: 24px; }
+.about p { color: #dbe4f0; }
+.points { margin: 16px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.points li { background: rgba(255,255,255,0.06); border-radius: 12px; padding: 12px 14px; }
+
+.contact-grid { display: grid; gap: 20px; align-items: start; }
+.panel { background: white; border: 1px solid var(--line); border-radius: 20px; padding: 22px; }
+.form { display: grid; gap: 14px; }
+.field { display: grid; gap: 6px; }
+.field label { font-weight: 600; font-size: 14px; }
+.field input {
+  min-height: 48px; border: 1px solid #cbd5e1; border-radius: 12px; padding: 12px 14px; background: white;
+}
+.field input[aria-invalid="true"] { border-color: var(--danger); }
+.error { display: none; color: var(--danger); font-size: 13px; }
+.error:not(:empty) { display: block; }
+.form-status { display: none; background: #ecfdf3; color: #166534; border-radius: 12px; padding: 14px; }
+.form-status.show { display: block; }
+.form.is-sent .form-fields { display: none; }
+.hint { color: var(--muted); font-size: 13px; }
+.direct { display: grid; gap: 8px; margin-top: 16px; }
+.direct a { font-weight: 600; }
+
+.page-hero { padding: 40px 0 12px; }
+.prose { max-width: 44rem; padding-bottom: 64px; }
+.prose h2 { font-size: 24px; margin: 28px 0 8px; }
+.prose p { color: var(--muted); }
+
+footer { background: var(--navy); color: #cbd5e1; padding: 40px 0 28px; }
+.foot { display: grid; gap: 24px; }
+.foot a { color: #e2e8f0; text-decoration: none; }
+.foot h2 { color: white; font-size: 14px; margin-bottom: 10px; }
+.foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.fine { margin-top: 24px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.08); display: flex; justify-content: space-between; gap: 12px; font-size: 13px; }
+.credits { margin: 10px 0 0; font-size: 12px; color: #94a3b8; }
+.callbar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 18;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+  background: rgba(15, 23, 42, 0.96);
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+.page-hero h1 { max-width: 14em; }
+.page-hero .sub { margin: 12px 0 0; color: var(--muted); max-width: 40rem; font-size: 17px; }
+.contact-card { background: white; border: 1px solid var(--line); border-radius: 20px; padding: 22px; }
+
+@media (min-width: 860px) {
+  body { padding-bottom: 0; }
+  .callbar { display: none; }
+  .wrap { width: min(1160px, calc(100% - 64px)); }
+  .menu-btn, .mobile-nav { display: none; }
+  .nav-links { display: flex; }
+  .hero-grid { grid-template-columns: 1.05fr 0.95fr; align-items: center; padding: 56px 0 72px; gap: 36px; }
+  .hero-actions .btn { flex: none; }
+  .devices { min-height: 430px; padding-right: 36px; }
+  .phone { width: 158px; right: 0; bottom: 36px; }
+  .gallery, .steps, .include, .prices { grid-template-columns: repeat(3, 1fr); }
+  .include { grid-template-columns: repeat(3, 1fr); }
+  .about { grid-template-columns: 0.9fr 1.1fr; }
+  .about img { height: 100%; }
+  .contact-grid, .foot { grid-template-columns: 1fr 1fr; }
+  .foot { grid-template-columns: 2fr 1fr 1fr; }
+  .compare { height: 500px; }
+  .mock-new img.hero-img { height: 280px; }
+  .old-main img { height: 180px; }
+}
+
+@media (max-width: 859px) {
+  .devices { padding: 0 0 8px; min-height: 0; }
+  .laptop { width: 100%; }
+  .site-shot .pad { padding-right: 12px; }
+  .phone {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: 132px;
+    margin: 14px 0 0 auto;
+  }
+  .compare { height: 360px; }
+  .mock-new img.hero-img { height: 100%; }
+  .mock-new .pad {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    left: auto;
+    width: min(46%, 180px);
+    padding: 0;
+  }
+  .mock-new .pad strong,
+  .mock-new .pad p,
+  .mock-new .shot-call { display: none; }
+  .mock-new .shot-actions { margin: 0; }
+}
+
+@media (max-width: 430px) {
+  .nav-actions .btn-sm { padding: 0 10px; font-size: 13px; }
+  .brand-text small { letter-spacing: 0.08em; }
+  .compare { height: 360px; }
+  .mock-new img.hero-img { height: 100%; }
+  .old-body { grid-template-columns: 72px 1fr; }
+}
+
+</style>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#182230"/><path d="M14 46V18h8.4l9.6 16.2L41.6 18H50v28h-7.4V29.2L34.2 44h-4.4L21.4 29.2V46H14z" fill="#ffffff"/><rect x="16" y="50" width="32" height="4" rx="2" fill="#e07a22"/></svg>
+        <span class="brand-text"><span><b>Mi</b><b class="amber">Leads</b></span><small>TRADE WEBSITES</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#how">How it works</a>
+        <a href="#included">What's included</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About me</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm" href="tel:07914147078">Call</a>
+        <a class="btn btn-amber btn-sm" href="/apply">Get a free preview</a>
+        <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu"><span></span></button>
+      </div>
+    </div>
+    <nav class="wrap mobile-nav" id="mobile-nav" data-mobile-nav aria-label="Mobile">
+      <a href="#how">How it works</a>
+      <a href="#included">What's included</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#about">About me</a>
+      <a href="/privacy">Privacy</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <img class="hero-photo" src="/assets/driveway-block.jpg" alt="" width="1800" height="1202">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker">For UK driveway, paving, surfacing and groundworks contractors</p>
+          <h1>Your work is good. Your website should show it.</h1>
+          <p class="sub">I build fast, mobile-first websites for driveway, paving, surfacing and groundworks firms, and tune up your Google Business Profile so local customers can find you, see your work and ask for a quote.</p>
+          <div class="hero-actions">
+            <a class="btn btn-amber" href="/apply">Get a free preview</a>
+            <a class="btn btn-ghost" href="tel:07914147078">Call 07914 147078</a>
+          </div>
+          <p class="fineprint">See your new homepage before you pay anything. Intro price £295 for the first three firms.</p>
+        </div>
+
+        <div class="devices" aria-label="Example homepage preview on a laptop and phone">
+          <div class="laptop">
+            <div class="laptop-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+            <div class="site-shot">
+              <img src="/assets/driveway-frontage.jpg" alt="Example preview photo of a finished residential driveway" width="1800" height="1200">
+              <div class="pad">
+                <strong>Hale Driveways · Oxford</strong>
+                <p>Block paving, resin and patios, with a quote form a customer can use from the van.</p>
+                <span class="rating">5.0 ★ Google rating</span>
+                <div class="shot-actions">
+                  <span class="shot-call">Tap to call</span>
+                  <span class="shot-quote">Get a quote</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="phone">
+            <div class="phone-bar"><span class="dot"></span></div>
+            <img src="/assets/driveway-block.jpg" alt="Example phone preview of a block-paved driveway" width="1800" height="1202">
+            <div class="pad">
+              <strong>Hale Driveways</strong>
+              <div class="shot-actions"><span class="shot-call">Call</span></div>
+            </div>
+          </div>
+          <p class="example-note">Example preview only. Your firm gets its own homepage.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="compare">
+      <div class="wrap">
+        <p class="section-kicker">Before and after</p>
+        <h2>Drag to see a dated site next to a MiLeads refresh</h2>
+        <p class="lede">Same firm, same work. The difference is whether a customer on their phone can see the jobs, trust the reviews and call.</p>
+        <div class="compare-wrap">
+          <div class="compare" data-compare>
+            <div class="compare-layer mock mock-new">
+              <div class="trustbar"><span>Hale Driveways</span><span>5.0 ★ Oxford</span><span>Tap to call</span></div>
+              <img class="hero-img" src="/assets/driveway-block.jpg" alt="Modern homepage preview with a finished block-paved driveway" width="1800" height="1202">
+              <div class="pad">
+                <strong>Block paving and driveways in Oxford</strong>
+                <p>Clear services, finished jobs and a quote form that works on a phone.</p>
+                <div class="shot-actions">
+                  <span class="shot-call">Call the firm</span>
+                  <span class="shot-quote">Get a quote</span>
+                </div>
+              </div>
+            </div>
+            <div class="compare-layer compare-before" data-compare-before>
+              <div class="mock mock-old" data-compare-before-inner>
+              <div class="old-shell">
+                <div class="old-head">HALE DRIVEWAYS</div>
+                <div class="old-nav">Home | About | Services | Contact</div>
+                <div class="old-body">
+                  <div class="old-side">Menu<br>Paving<br>Drives<br>Patios</div>
+                  <div class="old-main">
+                    <p>Welcome. Please browse our pages.</p>
+                    <img src="/assets/driveway-before.jpg" alt="Dated website preview with a worn concrete driveway" width="1800" height="1198">
+                    <p class="old-phone">Tel: 01865 000000<br>Best viewed in Internet Explorer</p>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+            <div class="compare-handle" data-compare-handle aria-hidden="true">↔</div>
+            <input type="range" min="0" max="100" value="50" data-compare-range aria-label="Compare the old website with the refreshed homepage">
+          </div>
+          <div class="compare-labels"><span>2012-era site</span><span>MiLeads refresh</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="examples">
+      <div class="wrap">
+        <p class="section-kicker">Example previews</p>
+        <h2>Homepages built around the work customers actually buy</h2>
+        <p class="lede">These are example layouts, not client sites. Each one leads with a real job photo, a clear service and a way to call.</p>
+        <div class="gallery">
+          <article class="card">
+            <div class="browser-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">haledriveways.example</span></div>
+            <img src="/assets/driveway-block.jpg" alt="Freshly laid block-paved residential driveway" width="1800" height="1202">
+            <div class="pad">
+              <h3>Block paving</h3>
+              <p>A homepage that opens on the finished drive, the towns covered and a tap-to-call button.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="browser-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">northstardrives.example</span></div>
+            <img src="/assets/driveway-frontage.jpg" alt="Modern stone-edged residential driveway frontage" width="1800" height="1200">
+            <div class="pad">
+              <h3>Resin and stone-edged driveways</h3>
+              <p>A clean frontage photo, Google rating and quote form, ready for someone searching on their phone.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="browser-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">cotswoldpatios.example</span></div>
+            <img src="/assets/patio-sandstone.jpg" alt="Natural sandstone patio behind a UK brick house" width="1800" height="1580">
+            <div class="pad">
+              <h3>Natural stone patios</h3>
+              <p>Garden paving shown properly, with reviews and a simple way to ask for a price.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="how">
+      <div class="wrap">
+        <p class="section-kicker">How it works</p>
+        <h2>Three steps, and you're back on site</h2>
+        <div class="steps">
+          <article class="step-card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+            <p class="step-num">01</p>
+            <h3>I build you a free preview</h3>
+            <p>Send me your firm's name and the area you cover. I'll build a homepage preview just for your business, using your services, your location and your public reviews, along with three quick ways to improve your Google Business Profile.</p>
+          </article>
+          <article class="step-card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h4l10-10-4-4L4 16v4z"/><path d="M13 7l4 4"/></svg></div>
+            <p class="step-num">02</p>
+            <h3>We make a few quick tweaks</h3>
+            <p>Like what you see? Tell me what you'd change. Send over photos of your best jobs and any details you want included, and I'll finish the full site.</p>
+          </article>
+          <article class="step-card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></div>
+            <p class="step-num">03</p>
+            <h3>You're live in days</h3>
+            <p>Once you're happy, I put your new website live and sort your Google Business Profile tune-up. You get on with the job.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="included">
+      <div class="wrap">
+        <p class="section-kicker">What's included</p>
+        <h2>Everything a customer needs to pick up the phone</h2>
+        <div class="include">
+          <article class="include-card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+            <h3>A fast, mobile-first website</h3>
+            <p>Homepage and services, tap-to-call, a project gallery, customer reviews, service areas and a simple quote form.</p>
+          </article>
+          <article class="include-card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+            <h3>Google Business Profile tune-up</h3>
+            <p>Primary and secondary categories, an up-to-date services list, a rewritten description, and a checklist for photos and reviews.</p>
+          </article>
+          <article class="include-card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 8l8 6 8-6"/></svg></div>
+            <h3>You deal with me</h3>
+            <p>No account managers and no handover. If something needs changing, you message me directly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="pricing">
+      <div class="wrap">
+        <p class="section-kicker">Pricing</p>
+        <h2>Fixed prices. No surprises.</h2>
+        <div class="prices">
+          <article class="price featured">
+            <p class="tag">Intro offer</p>
+            <h3>First three firms</h3>
+            <p class="amount">£295</p>
+            <p>Fixed price for the first three firms. The full website refresh and Google Business Profile tune-up, so I can build case studies and testimonials.</p>
+            <a class="btn btn-amber" href="/apply">Claim an intro spot</a>
+          </article>
+          <article class="price">
+            <p class="tag">Standard</p>
+            <h3>After the first three firms</h3>
+            <p class="amount">£495</p>
+            <p>The same full website refresh and Google Business Profile tune-up, at the standard fixed price.</p>
+            <a class="btn btn-navy" href="/apply">Get a free preview</a>
+          </article>
+          <article class="price">
+            <p class="tag">Optional</p>
+            <h3>Upkeep</h3>
+            <p class="amount">£120–£150</p>
+            <p>A month, if you want me to keep looking after it. Hosting, small website updates and weekly posts on your Google Business Profile.</p>
+            <a class="btn btn-line" href="/apply">Ask about upkeep</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="about">
+      <div class="wrap">
+        <div class="about">
+          <img src="/assets/patio-garden.jpg" alt="Landscaped garden with natural stone paving" width="1800" height="1200">
+          <div class="pad">
+            <p class="section-kicker">Oxfordshire</p>
+            <h2>You deal with me. That's it.</h2>
+            <p>I'm Isaac Hendon, based in Bicester, Oxfordshire. I build each site myself. No account managers, no handover to a junior.</p>
+            <p>I work with established firms that do good work and have the reviews to prove it, but whose website hasn't kept up. Or firms that don't have a website yet. I'm starting here in Oxfordshire and working with contractors across the UK.</p>
+            <ul class="points">
+              <li><b>Built around your firm.</b> Your services, your jobs and your area, written in plain English.</li>
+              <li><b>See it first.</b> You get a free preview before you decide to go ahead.</li>
+              <li><b>One person to talk to.</b> If something needs changing, you message me directly.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="section-kicker">Free preview</p>
+          <h2>Want to see what your new website could look like?</h2>
+          <p class="lede">Send your firm's name and the area you cover. I'll get back to you within 24 hours.</p>
+          <div class="direct">
+            <a href="mailto:isaachendon@mileads.co.uk?subject=Free%20website%20preview">Email isaachendon@mileads.co.uk</a>
+            <a href="tel:07914147078">Call 07914 147078</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <form class="form" data-preview-form novalidate>
+            <div class="form-status" data-form-status tabindex="-1" role="status">
+              Thanks. Your email app should open with these details filled in. Send that message and I'll get back to you within 24 hours.
+              If it doesn't open, <a data-mailto-link href="mailto:isaachendon@mileads.co.uk?subject=Free%20website%20preview">email me directly</a>
+              or call <a href="tel:07914147078">07914 147078</a>.
+            </div>
+            <div class="form-fields">
+              <div class="field">
+                <label for="home-name">Name</label>
+                <input id="home-name" name="name" autocomplete="name" required>
+                <div class="error" data-error-for="name"></div>
+              </div>
+              <div class="field">
+                <label for="home-business">Business name</label>
+                <input id="home-business" name="business" autocomplete="organization" required>
+                <div class="error" data-error-for="business"></div>
+              </div>
+              <div class="field">
+                <label for="home-area">Town/Area</label>
+                <input id="home-area" name="area" autocomplete="address-level2" required>
+                <div class="error" data-error-for="area"></div>
+              </div>
+              <div class="field">
+                <label for="home-website">Website URL <span class="hint">if any</span></label>
+                <input id="home-website" name="website" inputmode="url" autocomplete="url" placeholder="yourfirm.co.uk">
+                <div class="error" data-error-for="website"></div>
+              </div>
+              <div class="field">
+                <label for="home-contact">Phone or Email</label>
+                <input id="home-contact" name="contact" autocomplete="tel" required>
+                <div class="error" data-error-for="contact"></div>
+              </div>
+              <button class="btn btn-amber btn-block" type="submit">Request my free preview</button>
+              <p class="hint">This opens an email to Isaac with your details. Nothing is sent until you send that email. See the <a href="/privacy">privacy notice</a>.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <a class="brand" href="/">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#182230"/><path d="M14 46V18h8.4l9.6 16.2L41.6 18H50v28h-7.4V29.2L34.2 44h-4.4L21.4 29.2V46H14z" fill="#ffffff"/><rect x="16" y="50" width="32" height="4" rx="2" fill="#e07a22"/></svg>
+            <span class="brand-text"><span><b>Mi</b><b class="amber">Leads</b></span><small>TRADE WEBSITES</small></span>
+          </a>
+          <p style="margin:12px 0 0; max-width: 28rem">Websites and Google Business Profile tune-ups for UK driveway, paving, surfacing and groundworks contractors.</p>
+          <p class="credits">Example photos from Pexels and Unsplash. They show the kind of work a trade homepage should lead with, not MiLeads client jobs.</p>
+        </div>
+        <div>
+          <h2>Site</h2>
+          <ul>
+            <li><a href="#how">How it works</a></li>
+            <li><a href="#included">What's included</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#about">About me</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:isaachendon@mileads.co.uk">isaachendon@mileads.co.uk</a></li>
+            <li><a href="tel:07914147078">07914 147078</a></li>
+            <li><a href="/apply">Get a free preview</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="fine">
+        <span>© 2026 MiLeads · Based in Bicester, Oxfordshire, UK</span>
+        <span><a href="/privacy">Privacy</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="callbar">
+    <a class="btn btn-ghost" href="tel:07914147078">Call 07914 147078</a>
+    <a class="btn btn-amber" href="/apply">Free preview</a>
+  </div>
+
+  <script src="/compare.js"></script>
+  <script src="/form.js"></script>
+</body>
+</html>
