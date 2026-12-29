@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>PMK Surfaces | Free homepage preview by MiLeads</title>
+  <style>
+:root {
+  --bg: #f6f3ee;
+  --ink: #1c1c1c;
+  --muted: #5c584f;
+  --brand: #1e2933;
+  --brand-2: #243140;
+  --accent: #d0892b;
+  --accent-ink: #1a1408;
+  --card: #ffffff;
+  --line: #e4ddd2;
+  --hero-ink: #f7f4ee;
+  --soft: #efe8dc;
+  --radius: 16px;
+  --shadow: 0 10px 30px rgba(20, 24, 28, 0.08);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.55;
+}
+a { color: inherit; }
+.skip { position: absolute; left: -999px; top: 0; }
+.skip:focus { left: 12px; top: 12px; background: #fff; padding: 8px 12px; z-index: 20; }
+.topbar {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px 16px;
+  background: var(--brand);
+  color: var(--hero-ink);
+  box-shadow: 0 2px 10px rgba(0,0,0,.18);
+}
+.brand { font-weight: 700; font-size: 0.98rem; line-height: 1.25; }
+.brand small { display: block; font-weight: 500; opacity: .8; font-size: .75rem; }
+.callbtn, .btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 10px 16px; border-radius: 999px;
+  text-decoration: none; font-weight: 700; border: 0; cursor: pointer;
+  font-size: 0.95rem;
+}
+.callbtn { background: var(--accent); color: var(--accent-ink); white-space: nowrap; }
+.hero {
+  background:
+    radial-gradient(900px 320px at 100% 0%, color-mix(in srgb, var(--accent) 38%, transparent), transparent 62%),
+    linear-gradient(160deg, var(--brand) 0%, var(--brand-2) 100%);
+  color: var(--hero-ink);
+  padding: 36px 18px 42px;
+}
+.wrap { width: min(1080px, 100%); margin: 0 auto; }
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; font-weight: 700; opacity: .86; margin: 0 0 10px; }
+h1 { font-size: clamp(1.85rem, 7vw, 3.2rem); line-height: 1.08; margin: 0 0 12px; letter-spacing: -0.02em; }
+.lede { font-size: 1.05rem; max-width: 40rem; margin: 0 0 18px; }
+.badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.22);
+  border-radius: 999px; padding: 8px 12px; font-weight: 700; margin-bottom: 18px;
+}
+.stars { color: var(--accent); letter-spacing: 1px; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn-primary { background: var(--accent); color: var(--accent-ink); }
+.btn-ghost { background: transparent; color: var(--hero-ink); border: 1.5px solid rgba(255,255,255,.55); }
+section { padding: 42px 18px; }
+h2 { font-size: clamp(1.45rem, 4vw, 2rem); margin: 0 0 8px; letter-spacing: -0.02em; }
+.section-lead { color: var(--muted); margin: 0 0 22px; max-width: 44rem; }
+.grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 18px; box-shadow: var(--shadow);
+}
+.card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.card p { margin: 0; color: var(--muted); }
+.mark { width: 36px; height: 4px; border-radius: 99px; background: var(--accent); margin-bottom: 12px; }
+.trust { background: var(--soft); }
+.rating-panel {
+  display: flex; flex-wrap: wrap; gap: 16px; align-items: center;
+  background: var(--brand); color: var(--hero-ink); border-radius: var(--radius); padding: 18px; margin-bottom: 16px;
+}
+.rating-num { font-size: 2.4rem; font-weight: 800; line-height: 1; }
+blockquote.quote { margin: 0; }
+.quote p { color: var(--ink); font-size: 1.02rem; }
+.quote footer { margin-top: 10px; color: var(--muted); font-size: .9rem; }
+.areas { display: flex; flex-wrap: wrap; gap: 8px; }
+.pill {
+  background: var(--card); border: 1px solid var(--line); border-radius: 999px;
+  padding: 8px 12px; font-weight: 600; font-size: .92rem;
+}
+.quote-sec { background: var(--brand); color: var(--hero-ink); }
+.quote-sec .section-lead { color: rgba(255,255,255,.82); }
+form.enquiry {
+  background: var(--card); color: var(--ink); border-radius: var(--radius); padding: 18px;
+  display: grid; gap: 12px;
+}
+label { display: grid; gap: 6px; font-weight: 650; font-size: .92rem; }
+input, select, textarea {
+  width: 100%; min-height: 46px; border: 1px solid #d5d0c8; border-radius: 10px;
+  padding: 10px 12px; font: inherit; background: #fff; color: var(--ink);
+}
+textarea { min-height: 110px; resize: vertical; }
+.notice { display: none; margin: 0; padding: 10px 12px; border-radius: 10px; background: var(--soft); }
+.notice.show { display: block; }
+footer.site { background: #12161a; color: #f4f1ea; padding: 28px 18px 18px; }
+footer.site a { color: #fff; }
+footer.site p { margin: 8px 0 0; }
+.foot-grid { display: grid; gap: 16px; }
+.ribbon {
+  margin-top: 18px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.14);
+  font-size: .86rem; opacity: .86;
+}
+.points { display: grid; gap: 10px; margin-top: 18px; }
+.point { display: flex; gap: 10px; align-items: flex-start; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); margin-top: 8px; flex: none; }
+@media (min-width: 720px) {
+  .grid.services { grid-template-columns: repeat(3, 1fr); }
+  .grid.reviews { grid-template-columns: repeat(2, 1fr); }
+  .foot-grid { grid-template-columns: 1.3fr 1fr 1fr; }
+  form.enquiry { grid-template-columns: 1fr 1fr; }
+  form.enquiry .full, form.enquiry .notice, form.enquiry button { grid-column: 1 / -1; }
+  .hero { padding: 64px 24px 72px; }
+  section { padding: 64px 24px; }
+}
+:root{--bg:#f6f2ee;--ink:#241c1c;--muted:#655955;--brand:#3a2a2c;--brand-2:#4a3334;--accent:#c9845a;--accent-ink:#24160f;--card:#fffaf7;--line:#eadfd6;--soft:#f0e4da;--hero-ink:#fbf7f4;}
+  
+.mileads-preview-banner {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10000;
+  box-sizing: border-box;
+  background: #0f172a;
+  color: #f8fafc;
+  border-top: 2px solid #e07a22;
+  padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
+  font: 12.5px/1.4 "Segoe UI", system-ui, -apple-system, sans-serif;
+  text-align: center;
+}
+.mileads-preview-banner p { margin: 0; }
+.mileads-preview-banner a { color: #e07a22; font-weight: 650; text-decoration: underline; text-underline-offset: 2px; }
+.mileads-preview-banner a:hover { color: #f0a15a; }
+body { padding-bottom: 56px; }
+@media (max-width: 720px) {
+  body { padding-bottom: 80px; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#quote">Skip to quote form</a>
+  <header class="topbar">
+    <div class="brand">PMK Surfaces<small>Henley-on-Thames, Oxfordshire</small></div>
+    <a class="callbtn" href="tel:+447538136899">Call 07538 136899</a>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <p class="eyebrow">Paving, patios and driveways in Henley-on-Thames</p>
+      <h1 id="hero-title">PMK Surfaces</h1>
+      <p class="lede">Expert paving, patios and driveways in and around Henley-on-Thames. The website says Peter Kurzewski has been delivering this work for over 20 years.</p>
+      <div class="badge"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 ★ from 8 Google reviews</div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#quote">Get a Free Quote</a>
+        <a class="btn btn-ghost" href="tel:+447538136899">Call Now</a>
+      </div>
+      <div class="points">
+        <div class="point"><span class="dot"></span><span>Based in Henley-on-Thames</span></div>
+<div class="point"><span class="dot"></span><span>Driveways in block paving, resin-bound and tarmac</span></div>
+<div class="point"><span class="dot"></span><span>Patios in porcelain, natural stone and sandstone</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <h2 id="services-title">Services</h2>
+      <p class="section-lead">Services listed on pmksurfaces.co.uk.</p>
+      <div class="grid services">
+        <article class="card"><div class="mark"></div><h3>Driveways</h3><p>Driveway installation in block paving, resin-bound and tarmac.</p></article>
+<article class="card"><div class="mark"></div><h3>Patios</h3><p>Patio design and installation using porcelain, natural stone and sandstone.</p></article>
+<article class="card"><div class="mark"></div><h3>Paving and pathways</h3><p>Garden paths, walkways and decorative paving.</p></article>
+<article class="card"><div class="mark"></div><h3>Outdoor tiling</h3><p>Exterior porcelain tile installation for patios, terraces and outdoor areas.</p></article>
+<article class="card"><div class="mark"></div><h3>Landscaping and fencing</h3><p>Hard landscaping, including retaining walls, garden structures and fencing.</p></article>
+<article class="card"><div class="mark"></div><h3>Cleaning, sealing and repairs</h3><p>Pressure washing and sealing, plus repairs to existing surfaces.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <h2 id="reviews-title">Trust and Google reviews</h2>
+      <p class="section-lead">The PMK homepage has a “What our customers say” heading, but the text under it is business statistics rather than customer quotes. This section shows the Google rating only.</p>
+      <div class="rating-panel">
+        <div class="rating-num">5.0</div>
+        <div>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <strong>5.0 ★ from 8 Google reviews</strong>
+          <div>Google rating for PMK Surfaces.</div>
+        </div>
+      </div>
+      <div class="grid reviews">
+        <article class="card"><h3>5.0 ★ from 8 Google reviews</h3><p>No customer review quotes were published in copyable form on the live site, so none are shown here.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="areas" aria-labelledby="areas-title">
+    <div class="wrap">
+      <h2 id="areas-title">Service areas</h2>
+      <p class="section-lead">Areas listed on the PMK Surfaces website. The contact page says the firm serves a 25-mile radius from Henley-on-Thames.</p>
+      <div class="areas">
+        <span class="pill">Henley-on-Thames</span>
+<span class="pill">Reading</span>
+<span class="pill">Marlow</span>
+<span class="pill">High Wycombe</span>
+<span class="pill">Caversham</span>
+<span class="pill">Maidenhead</span>
+<span class="pill">Shiplake</span>
+<span class="pill">Wargrave</span>
+<span class="pill">Sonning</span>
+<span class="pill">Twyford</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-sec" id="quote" aria-labelledby="quote-title">
+    <div class="wrap">
+      <h2 id="quote-title">Get a free quote</h2>
+      <p class="section-lead">Share a few details about the job. This is a static preview, so the form does not send anything.</p>
+      <form class="enquiry" id="enquiry">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>Postcode<input name="postcode" autocomplete="postal-code" required></label>
+        <label>Service needed
+          <select name="service" required>
+            <option value="">Choose a service</option>
+            <option>Driveways</option>
+<option>Patios</option>
+<option>Paving and pathways</option>
+<option>Outdoor tiling</option>
+<option>Landscaping and fencing</option>
+<option>Cleaning, sealing and repairs</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label class="full">Short job note<textarea name="note" placeholder="A few details about the driveway, patio or access"></textarea></label>
+        <button class="btn btn-primary" type="submit">Send quote request</button>
+        <p class="notice" id="notice" role="status">Thanks. This is a free homepage preview, so the form does not send your details. On a live site, this enquiry would go to PMK Surfaces.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site">
+    <div class="wrap foot-grid">
+      <div>
+        <strong>PMK Surfaces</strong>
+        <p>3, Paradise Mews, Paradise Rd, Henley-on-Thames RG9 1UD, United Kingdom</p>
+      </div>
+      <div>
+        <div>Phone: <a href="tel:+447538136899">07538 136899</a></div>
+        
+        <div>Email: <a href="mailto:pmkurzewski@gmail.com">pmkurzewski@gmail.com</a></div>
+      </div>
+      <div>Monday–Friday 7:30am–7:00pm · Saturday 8:00am–4:00pm · Sunday 9:00am–5:00pm</div>
+    </div>
+    <div class="wrap ribbon">Free homepage preview prepared by MiLeads (<a href="https://mileads.co.uk">mileads.co.uk</a>) for PMK Surfaces.</div>
+  </footer>
+  <script>
+    document.getElementById("enquiry").addEventListener("submit", function (e) {
+      e.preventDefault();
+      document.getElementById("notice").classList.add("show");
+    });
+  </script>
+  <div class="mileads-preview-banner" role="note">
+    <p>Free concept preview by <a href="https://mileads.co.uk">MiLeads</a> — not the live site. Questions? Call Isaac on <a href="tel:+447914147078">07914 147078</a> or reply to the email.</p>
+  </div>
+</body>
+</html>
