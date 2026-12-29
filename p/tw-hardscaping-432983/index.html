@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>TW Hardscaping Ltd | Free homepage preview by MiLeads</title>
+  <style>
+:root {
+  --bg:#f4f4f2; --ink:#1d1f21; --muted:#5b5f63; --brand:#2b2f33; --brand-2:#3a3f45; --accent:#f28c28; --accent-ink:#1f1408; --card:#ffffff; --line:#dcdcd8; --soft:#e9e9e5; --hero-ink:#f7f7f5;
+  --header-bg: var(--brand); --header-ink: var(--hero-ink); --eyebrow: inherit; --badge-bg: rgba(255,255,255,.12); --badge-line: rgba(255,255,255,.22); --star: var(--accent); --ghost-line: rgba(255,255,255,.55); --footer-bg: #12161a;
+  --footer-bg: #1b1e21;
+  --radius: 2px;
+  --shadow: 0 10px 30px rgba(20, 24, 28, 0.08);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.55;
+}
+a { color: inherit; }
+.skip { position: absolute; left: -999px; top: 0; }
+.skip:focus { left: 12px; top: 12px; background: #fff; padding: 8px 12px; z-index: 20; }
+.topbar {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px 16px;
+  background: var(--header-bg);
+  color: var(--header-ink);
+  box-shadow: 0 2px 10px rgba(0,0,0,.18);
+  
+}
+.brand { font-weight: 700; font-size: 0.98rem; line-height: 1.25; text-transform: uppercase; letter-spacing: .04em;}
+.brand small { display: block; font-weight: 500; opacity: .8; font-size: .75rem; }
+.callbtn, .btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 10px 16px; border-radius: 2px;
+  text-decoration: none; font-weight: 700; border: 0; cursor: pointer;
+  font-size: 0.95rem;
+}
+.callbtn { background: var(--accent); color: var(--accent-ink); white-space: nowrap; }
+.hero {
+  background: repeating-linear-gradient(135deg, rgba(242,140,40,.10) 0 14px, transparent 14px 28px), linear-gradient(160deg, #2b2f33 0%, #3a3f45 100%);
+  color: var(--hero-ink);
+  padding: 36px 18px 42px;
+  
+}
+.wrap { width: min(1080px, 100%); margin: 0 auto; }
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; font-weight: 700; opacity: .9; margin: 0 0 10px; color: var(--eyebrow); }
+h1 { font-size: clamp(1.85rem, 7vw, 3.2rem); line-height: 1.08; margin: 0 0 12px; letter-spacing: -0.02em; }
+h1::after { content: none; }
+.lede { font-size: 1.05rem; max-width: 40rem; margin: 0 0 18px; }
+.badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--badge-bg);
+  border: 1px solid var(--badge-line);
+  border-radius: 2px; padding: 8px 12px; font-weight: 700; margin-bottom: 18px;
+}
+.stars { color: var(--star); letter-spacing: 1px; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn-primary { background: var(--accent); color: var(--accent-ink); }
+.btn-ghost { background: transparent; color: var(--hero-ink); border: 1.5px solid var(--ghost-line); }
+section { padding: 42px 18px; }
+h2 { font-size: clamp(1.45rem, 4vw, 2rem); margin: 0 0 8px; letter-spacing: -0.02em; }
+.section-lead { color: var(--muted); margin: 0 0 22px; max-width: 44rem; }
+.grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 18px; box-shadow: var(--shadow);
+  
+}
+.card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.card p { margin: 0; color: var(--muted); }
+.mark { width: 36px; height: 6px; background: repeating-linear-gradient(135deg, var(--accent) 0 6px, #2b2f33 6px 12px); margin-bottom: 12px; }
+.trust { background: var(--soft); }
+.rating-panel {
+  display: flex; flex-wrap: wrap; gap: 16px; align-items: center;
+  background: var(--brand); color: var(--hero-ink); border-radius: var(--radius); padding: 18px; margin-bottom: 16px;
+}
+.rating-num { font-size: 2.4rem; font-weight: 800; line-height: 1; }
+blockquote.quote { margin: 0; }
+.quote p { color: var(--ink); font-size: 1.02rem; }
+.quote footer { margin-top: 10px; color: var(--muted); font-size: .9rem; }
+.areas { display: flex; flex-wrap: wrap; gap: 8px; }
+.pill {
+  background: var(--card); border: 1px solid var(--line); border-radius: 2px;
+  padding: 8px 12px; font-weight: 600; font-size: .92rem;
+}
+.quote-sec { background: var(--brand); color: var(--hero-ink); }
+.quote-sec .section-lead { color: rgba(255,255,255,.84); }
+form.enquiry {
+  background: var(--card); color: var(--ink); border-radius: var(--radius); padding: 18px;
+  display: grid; gap: 12px;
+}
+label { display: grid; gap: 6px; font-weight: 650; font-size: .92rem; }
+input, select, textarea {
+  width: 100%; min-height: 46px; border: 1px solid #cfd3d6; border-radius: 10px;
+  padding: 10px 12px; font: inherit; background: #fff; color: var(--ink);
+}
+textarea { min-height: 110px; resize: vertical; }
+.notice { display: none; margin: 0; padding: 10px 12px; border-radius: 10px; background: var(--soft); }
+.notice.show { display: block; }
+footer.site { background: var(--footer-bg); color: #f4f1ea; padding: 28px 18px 18px; }
+footer.site a { color: #fff; }
+footer.site p { margin: 8px 0 0; }
+.foot-grid { display: grid; gap: 16px; }
+.ribbon {
+  margin-top: 18px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.14);
+  font-size: .86rem; opacity: .86;
+}
+.points { display: grid; gap: 10px; margin-top: 18px; }
+.point { display: flex; gap: 10px; align-items: flex-start; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); margin-top: 8px; flex: none; }
+@media (min-width: 720px) {
+  .grid.services { grid-template-columns: repeat(3, 1fr); }
+  .grid.reviews { grid-template-columns: repeat(2, 1fr); }
+  .foot-grid { grid-template-columns: 1.3fr 1fr 1fr; }
+  form.enquiry { grid-template-columns: 1fr 1fr; }
+  form.enquiry .full, form.enquiry .notice, form.enquiry button { grid-column: 1 / -1; }
+  .hero { padding: 64px 24px 72px; }
+  section { padding: 64px 24px; }
+}
+  
+.mileads-preview-banner {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10000;
+  box-sizing: border-box;
+  background: #0f172a;
+  color: #f8fafc;
+  border-top: 2px solid #e07a22;
+  padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
+  font: 12.5px/1.4 "Segoe UI", system-ui, -apple-system, sans-serif;
+  text-align: center;
+}
+.mileads-preview-banner p { margin: 0; }
+.mileads-preview-banner a { color: #e07a22; font-weight: 650; text-decoration: underline; text-underline-offset: 2px; }
+.mileads-preview-banner a:hover { color: #f0a15a; }
+body { padding-bottom: 56px; }
+@media (max-width: 720px) {
+  body { padding-bottom: 80px; }
+}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#quote">Skip to quote form</a>
+  <header class="topbar">
+    <div class="brand">TW Hardscaping Ltd<small>Hailey, Witney, Oxfordshire</small></div>
+    <a class="callbtn" href="tel:+441993835152">Call 01993 835152</a>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <p class="eyebrow">Groundworks, block paving and driveways in Witney, Oxfordshire</p>
+      <h1 id="hero-title">TW Hardscaping Ltd</h1>
+      <p class="lede">A Witney-based company offering groundworks, block paving, driveways and drainage throughout Oxfordshire and the surrounding regions, from Burford to Oxford and from Banbury to Thame.</p>
+      <div class="badge"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 ★ from 32 Google reviews</div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#quote">Get a Free Quote</a>
+        <a class="btn btn-ghost" href="tel:+441993835152">Call Now</a>
+      </div>
+      <div class="points">
+        <div class="point"><span class="dot"></span><span>Working on sites in Witney, Oxford, Burford and the surrounding region since 2011</span></div>
+        <div class="point"><span class="dot"></span><span>More than 30 years of combined trade and business expertise, according to the website</span></div>
+        <div class="point"><span class="dot"></span><span>Public liability and employer&#x27;s liability insurance, as stated on the website</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <h2 id="services-title">Services</h2>
+      <p class="section-lead">Services listed by TW Hardscaping Ltd on twhardscaping.co.uk.</p>
+      <div class="grid services">
+        <article class="card"><div class="mark"></div><h3>Groundworks</h3><p>Resurfacing, kerbing and paving, beam and block floors, concrete floors, and new build and extension groundworks.</p></article>
+        <article class="card"><div class="mark"></div><h3>Block paving</h3><p>Driveway, pathway, patio and courtyard block paving, plus edging, coping and kerbs.</p></article>
+        <article class="card"><div class="mark"></div><h3>Driveways</h3><p>Block paving, concrete, gravel and shingle, tarmac, resin-bonded and permeable driveways.</p></article>
+        <article class="card"><div class="mark"></div><h3>Drainage</h3><p>Drainage groundworks, foul and surface water drainage, sewer connections and repairs, manholes and septic tanks.</p></article>
+        <article class="card"><div class="mark"></div><h3>Demolition</h3><p>Demolition from small structures and garage blocks to barns and homes.</p></article>
+        <article class="card"><div class="mark"></div><h3>Slabbing</h3><p>Garden slabbing in materials such as travertine, granite, concrete blocks and natural stone.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust" id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <h2 id="reviews-title">Client comments published on the TW Hardscaping website</h2>
+      <p class="section-lead">Rated 5.0 from 32 Google reviews. The quotes below are published in the “What Our Clients Say About Us” section of the TW Hardscaping homepage.</p>
+      <div class="rating-panel">
+        <div class="rating-num">5.0</div>
+        <div>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <strong>5.0 ★ from 32 Google reviews</strong>
+          <div>Google rating for TW Hardscaping Ltd, checked on Google Maps on 29 December 2026.</div>
+        </div>
+      </div>
+      <div class="grid reviews">
+        <blockquote class="card quote"><p>“TWH installed a block paving driveway for us. From beginning to end Tom offered a professional and informed service. During the works the site was kept neat and tidy despite the confined space and lack of storage space for equipment and supplies. The workmanship throughout was excellent and the completed job looks amazing, I would have no hesitation in recommending TWH.”</p><footer>Colin Watts — published on twhardscaping.co.uk</footer></blockquote>
+        <blockquote class="card quote"><p>“We had Tom and his team in to block pave our driveway, they did a fantastic job. The team were professional, trustworthy, friendly, knowledgeable and considerate. They were on time and did everything to the highest standards.”</p><footer>Jamie Seeney — published on twhardscaping.co.uk</footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="areas" aria-labelledby="areas-title">
+    <div class="wrap">
+      <h2 id="areas-title">Service areas</h2>
+      <p class="section-lead">The Area Covered page lists the areas below, and says they are not limited to these.</p>
+      <div class="areas">
+        <span class="pill">Witney</span>
+        <span class="pill">Oxford</span>
+        <span class="pill">Burford</span>
+        <span class="pill">Abingdon-on-Thames</span>
+        <span class="pill">Banbury</span>
+        <span class="pill">Bicester</span>
+        <span class="pill">Carterton</span>
+        <span class="pill">Charlbury</span>
+        <span class="pill">Chipping Norton</span>
+        <span class="pill">Deddington</span>
+        <span class="pill">Didcot</span>
+        <span class="pill">Faringdon</span>
+        <span class="pill">Henley-on-Thames</span>
+        <span class="pill">Kidlington</span>
+        <span class="pill">Thame</span>
+        <span class="pill">Wallingford</span>
+        <span class="pill">Wantage</span>
+        <span class="pill">Watlington</span>
+        <span class="pill">Woodstock</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-sec" id="quote" aria-labelledby="quote-title">
+    <div class="wrap">
+      <h2 id="quote-title">Get a free quote</h2>
+      <p class="section-lead">Share a few details about the job. This is a static preview, so the form does not send anything.</p>
+      <form class="enquiry" id="enquiry">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>Postcode<input name="postcode" autocomplete="postal-code" required></label>
+        <label>Service needed
+          <select name="service" required>
+            <option value="">Choose a service</option>
+            <option>Groundworks</option>
+            <option>Block paving</option>
+            <option>Driveways</option>
+            <option>Drainage</option>
+            <option>Demolition</option>
+            <option>Slabbing</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label class="full">Short job note<textarea name="note" placeholder="A few details about the groundworks, driveway or drainage"></textarea></label>
+        <button class="btn btn-primary" type="submit">Send quote request</button>
+        <p class="notice" id="notice" role="status">Thanks. This is a free homepage preview, so the form does not send your details. On a live site, this enquiry would go to TW Hardscaping Ltd.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site">
+    <div class="wrap foot-grid">
+      <div>
+        <strong>TW Hardscaping Ltd</strong>
+        <p>Registered Office Address: Stacks, Priest Hill Lane, Hailey, Witney, Oxfordshire, OX29 9TT</p>
+      </div>
+      <div>
+        <div>Telephone: <a href="tel:+441993835152">01993 835152</a></div>
+        <div>Mobile: <a href="tel:+447771557274">07771 557274</a></div>
+        <div>Email: <a href="mailto:info@twhardscaping.co.uk">info@twhardscaping.co.uk</a></div>
+      </div>
+      <div>Company number 08482654, as listed on the website.</div>
+    </div>
+    <div class="wrap ribbon">Free homepage preview prepared by MiLeads (<a href="https://mileads.co.uk">mileads.co.uk</a>) for TW Hardscaping Ltd.</div>
+  </footer>
+  <script>
+    document.getElementById("enquiry").addEventListener("submit", function (e) {
+      e.preventDefault();
+      document.getElementById("notice").classList.add("show");
+    });
+  </script>
+  <div class="mileads-preview-banner" role="note">
+    <p>Free concept preview by <a href="https://mileads.co.uk">MiLeads</a> — not the live site. Questions? Call Isaac on <a href="tel:+447914147078">07914 147078</a> or reply to the email.</p>
+  </div>
+</body>
+</html>
